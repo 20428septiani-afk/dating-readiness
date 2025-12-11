@@ -1,3 +1,4 @@
+
 export type Question = {
   id: string;
   text: string;
@@ -9,8 +10,8 @@ export const questions: Question[] = [
     text: "After exchanging contact numbers with someone I like, I immediately ask them out on a date.",
   },
   {
-    id: "pastRelationships",
-    text: "I often find myself thinking about past relationships.",
+    id: "firstDatePriority",
+    text: "Which is the top priority when planning a first date?",
   },
   {
     id: "relationshipWork",
