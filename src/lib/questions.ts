@@ -6,7 +6,7 @@ export type Question = {
 export const questions: Question[] = [
   {
     id: "appropriateNextStep",
-    text: "what is the most appropriate step after you exchange contact numbers with someone you are interested in and want to ask him out?",
+    text: "After exchanging contact numbers with someone I like, I immediately ask them out on a date.",
   },
   {
     id: "pastRelationships",
