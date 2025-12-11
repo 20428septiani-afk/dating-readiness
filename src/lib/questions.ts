@@ -5,8 +5,8 @@ export type Question = {
 
 export const questions: Question[] = [
   {
-    id: "expressFeelings",
-    text: "I feel comfortable expressing my deepest feelings to a partner.",
+    id: "appropriateNextStep",
+    text: "what is the most appropriate step after you exchange contact numbers with someone you are interested in and want to ask him out?",
   },
   {
     id: "pastRelationships",
